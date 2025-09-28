@@ -134,7 +134,7 @@ int main(int argc, char** argv) {
             strategy = SH_MEM;
         } else if (arg == "--no-conflict") {
             strategy = NO_CONFL;
-        } else {
+        } else if (arg != "--no-shared-memory") {
             printUsage();
             return 1;
         }
